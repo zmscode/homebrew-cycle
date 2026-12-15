@@ -1,6 +1,6 @@
 cask "cycle" do
-  version "0.2.12"
-  sha256 "d809f1e5f6a9a09fb8f80424d99a0736ad4a7a973051800742b0b28cd3385672"
+  version "0.2.13"
+  sha256 "775274d357fa5fffd2d66330eb3de2fc8380d95fa86ac26a90eb07ebbb07ad4a"
 
   url "https://github.com/zmscode/Cycle/releases/download/v#{version}/Cycle-#{version}.zip"
   name "Cycle"
